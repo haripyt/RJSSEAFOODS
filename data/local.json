@@ -1,0 +1,23 @@
+<script type='application/ld+json'> 
+{
+  "@context": "http://www.schema.org",
+  "@type": "AnimalShelter",
+  "name": "RJS SEAFOODS",
+  "logo": "https://www.rjsseafoods.com/assets/images/rjs-logo-png.png",
+  "description": "Leading seafood supplier in Chennai offering premium frozen prawns, fish, and shellfish. Trusted global seafood sourcing, inspection, and logistics services.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Redhills",
+    "addressLocality": "Chennai",
+    "addressRegion": "TamilNadu",
+    "postalCode": "600052",
+    "addressCountry": "India"
+  },
+  "openingHours": "Mo 05:00-09:00 Tu 08:30-09:00 We 08:30-09:30 Th 16:00-08:30 Fr 07:30-08:30",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "78458 39740",
+    "contactType": "Call"
+  }
+}
+ </script>
